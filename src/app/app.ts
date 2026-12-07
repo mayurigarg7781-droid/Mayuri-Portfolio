@@ -37,10 +37,7 @@ export class App {
 
     this.isSending = true;
 
-    this.http.post<any>(
-      'http://localhost:3000/api/contact',
-      contactData
-    ).subscribe({
+    this.http.post<any>('/api/contact', contactData).subscribe({
 
       next: (response) => {
 
