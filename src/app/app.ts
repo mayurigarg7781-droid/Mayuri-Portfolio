@@ -1,10 +1,10 @@
 import { Component, signal, inject } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { RouterOutlet, RouterLink } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, RouterLink],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
@@ -13,6 +13,10 @@ export class App {
   protected readonly title = signal('mayuri-portfolio');
 
   private http = inject(HttpClient);
+
+  get currentUrl(): string {
+    return window.location.pathname;
+  }
 
   isSending = false;
 
@@ -40,17 +44,12 @@ export class App {
     this.http.post<any>('/api/contact', contactData).subscribe({
 
       next: (response) => {
-
         alert(response.message || 'Message sent successfully!');
-
         form.reset();
-
         this.isSending = false;
-
       },
 
       error: (error) => {
-
         console.error('Contact API Error:', error);
 
         alert(
@@ -59,10 +58,8 @@ export class App {
         );
 
         this.isSending = false;
-
       }
 
     });
-
   }
 }

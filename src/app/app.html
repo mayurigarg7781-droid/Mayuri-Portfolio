@@ -1,3 +1,4 @@
+@if (currentUrl === '/') {
 <!-- NAVBAR -->
 <nav class="navbar">
   <a href="#home" class="logo">Mayuri<span>.</span></a>
@@ -201,6 +202,9 @@
           <span>UX Research</span>
           <span>Figma</span>
         </div>
+        <a routerLink="/project/shopease" class="project-open-link">
+  View Case Study ↗
+</a>
 
       </div>
 
@@ -249,6 +253,9 @@
           <span>Data Visualization</span>
           <span>UI Design</span>
         </div>
+        <a routerLink="/project/fintrack" class="project-open-link">
+  View Case Study ↗
+</a>
 
       </div>
 
@@ -285,6 +292,9 @@
           <span>User Journey</span>
           <span>Prototyping</span>
         </div>
+        <a routerLink="/project/travelmate" class="project-open-link">
+  View Case Study ↗
+</a>
 
       </div>
 
@@ -321,6 +331,9 @@
           <span>Wireframing</span>
           <span>Figma</span>
         </div>
+        <a routerLink="/project/medicare" class="project-open-link">
+  View Case Study ↗
+</a>
 
       </div>
 
@@ -579,3 +592,6 @@
   <p>Designed with creativity & ♡ by Mayuri</p>
   <a href="#home">BACK TO TOP ↑</a>
 </footer>
+} @else {
+  <router-outlet></router-outlet>
+}

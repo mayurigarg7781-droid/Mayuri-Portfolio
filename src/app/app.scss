@@ -1162,3 +1162,19 @@ footer {
   }
 
 }
+.project-open-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: #8b5e3c;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid #8b5e3c;
+  padding-bottom: 5px;
+  transition: 0.3s ease;
+}
+
+.project-open-link:hover {
+  color: #3d291e;
+  transform: translateX(5px);
+}
