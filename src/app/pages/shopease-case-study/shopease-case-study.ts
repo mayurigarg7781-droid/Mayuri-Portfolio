@@ -10,4 +10,9 @@ import { RouterLink } from '@angular/router';
 })
 export class ShopeaseCaseStudy {
   projectName = 'ShopEase';
+
+  scrollToOverview(event: Event): void {
+    event.preventDefault();
+    document.getElementById('overview')?.scrollIntoView({ behavior: 'smooth' });
+  }
 }

@@ -4,7 +4,7 @@
   <nav class="case-navbar">
     <a routerLink="/" class="back-link">← Back to Portfolio</a>
     <span class="nav-brand">ShopEase<span>.</span></span>
-    <a href="#overview" class="nav-link">Case Study ↓</a>
+    <a href="#overview" (click)="scrollToOverview($event)" class="nav-link">Case Study ↓</a>
   </nav>
 
   <!-- HERO -->
@@ -19,7 +19,7 @@
         product discovery, shopping and checkout effortless.
       </p>
 
-      <a href="#overview" class="primary-btn">Explore Case Study ↓</a>
+      <a href="#overview" (click)="scrollToOverview($event)" class="primary-btn">Explore Case Study ↓</a>
     </div>
 
     <div class="hero-visual">

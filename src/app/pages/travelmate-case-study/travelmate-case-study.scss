@@ -1,8 +1,9 @@
 :host {
   display: block;
   font-family: 'Poppins', sans-serif;
-  color: #252d2b;
-  background: #fff;
+  color: #e8f0ed;
+  background: #0c1614;
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 * {
@@ -15,13 +16,14 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #fff;
+  background: #0c1614;
+  border-bottom: 1px solid #1d2e2b;
 }
 
 .tm-logo {
   font-size: 24px;
   font-weight: 800;
-  color: #174c45;
+  color: #e8f0ed;
   text-decoration: none;
 }
 
@@ -31,13 +33,18 @@
 
 .tm-back {
   text-decoration: none;
-  color: #174c45;
+  color: #b7ccc4;
   font-size: 14px;
   font-weight: 600;
+  transition: 0.3s;
+
+  &:hover {
+    color: #f2b56b;
+  }
 }
 
 .tm-hero {
-  background: #f6f4ed;
+  background: #111f1c;
   padding: 90px 10%;
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
@@ -47,7 +54,7 @@
 }
 
 .tm-label {
-  color: #5c9b83;
+  color: #7cc3a8;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -56,12 +63,12 @@
 .tm-hero h1 {
   font-size: clamp(38px, 5vw, 65px);
   line-height: 1.15;
-  color: #174c45;
+  color: #e8f0ed;
   margin: 22px 0;
 }
 
 .tm-hero-content > p {
-  color: #6c7773;
+  color: #a4b8b0;
   font-size: 15px;
   line-height: 1.9;
   max-width: 500px;
@@ -83,29 +90,43 @@
 .tm-meta small {
   font-size: 10px;
   letter-spacing: 1px;
-  color: #8a9690;
+  color: #7cc3a8;
 }
 
 .tm-meta strong {
   font-size: 13px;
-  color: #174c45;
+  color: #e8f0ed;
+}
+
+.tm-hero-content {
+  animation: cartoonPopIn 0.7s var(--spring) both;
 }
 
 .tm-hero-visual {
   display: flex;
   justify-content: center;
   align-items: center;
+  animation: cartoonPopIn 0.75s var(--spring) 0.15s both;
 }
 
 .tm-phone {
   width: 275px;
   min-height: 510px;
   padding: 18px;
-  border: 8px solid #252d2b;
+  border: 8px solid #2b413c;
   border-radius: 35px;
-  background: #fff;
-  box-shadow: 0 25px 60px rgba(23, 76, 69, 0.2);
+  background: #152522;
+  color: #e8f0ed;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
   position: relative;
+  animation: cartoonFloat 4.5s ease-in-out infinite;
+  transition: transform 0.45s var(--spring), box-shadow 0.45s var(--spring);
+
+  &:hover {
+    animation-play-state: paused;
+    transform: translateY(-8px) rotate(-1deg) scale(1.03);
+    box-shadow: 8px 10px 0 #f2b56b;
+  }
 }
 
 .tm-phone-top {
@@ -113,12 +134,13 @@
   justify-content: space-between;
   font-size: 10px;
   font-weight: 700;
+  color: #b7ccc4;
 }
 
 .tm-app-header {
   display: flex;
   justify-content: space-between;
-  color: #174c45;
+  color: #7cc3a8;
   font-weight: 800;
   margin-top: 22px;
 }
@@ -128,21 +150,21 @@
 }
 
 .tm-welcome small {
-  color: #8a9690;
+  color: #98aea5;
 }
 
 .tm-welcome h2 {
-  color: #174c45;
+  color: #e8f0ed;
   font-size: 23px;
   margin: 5px 0 15px;
 }
 
 .tm-search {
   padding: 13px;
-  background: #f3f6f3;
+  background: #1e332e;
   border-radius: 10px;
   font-size: 11px;
-  color: #82918a;
+  color: #a4b8b0;
   margin-bottom: 20px;
 }
 
@@ -151,7 +173,7 @@
   align-items: center;
   gap: 12px;
   padding: 10px;
-  background: #f8f8f5;
+  background: #1c2f2a;
   border-radius: 12px;
   margin-bottom: 12px;
 }
@@ -159,11 +181,16 @@
 .tm-destination-image {
   width: 65px;
   height: 65px;
-  background: #dcebe2;
+  background: #253f38;
   border-radius: 10px;
   display: grid;
   place-items: center;
   font-size: 30px;
+  transition: transform 0.35s var(--spring);
+}
+
+.tm-destination:hover .tm-destination-image {
+  animation: cartoonJelly 0.55s ease;
 }
 
 .tm-destination strong,
@@ -173,12 +200,12 @@
 
 .tm-destination strong {
   font-size: 11px;
-  color: #174c45;
+  color: #e8f0ed;
 }
 
 .tm-destination small {
   font-size: 9px;
-  color: #8a9690;
+  color: #98aea5;
   margin-top: 5px;
 }
 
@@ -186,7 +213,7 @@
   display: flex;
   justify-content: space-between;
   margin-top: 22px;
-  color: #174c45;
+  color: #7cc3a8;
 }
 
 .tm-bottom-nav span {
@@ -204,13 +231,13 @@
 }
 
 .tm-section h2 {
-  color: #174c45;
+  color: #e8f0ed;
   font-size: 38px;
   margin: 18px 0;
 }
 
 .tm-section > p {
-  color: #707b76;
+  color: #a4b8b0;
   font-size: 15px;
   line-height: 1.9;
   max-width: 850px;
@@ -218,7 +245,7 @@
 }
 
 .tm-light {
-  background: #f6f8f5;
+  background: #101c19;
 }
 
 .tm-card-grid {
@@ -229,31 +256,37 @@
 }
 
 .tm-card {
-  background: white;
+  background: #162623;
   padding: 35px 28px;
   border-radius: 15px;
-  border: 1px solid #e9eee9;
-  transition: 0.3s;
+  border: 1px solid #243b36;
+  transition: transform 0.4s var(--spring), border-color 0.3s ease, box-shadow 0.4s var(--spring);
 }
 
 .tm-card:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 15px 35px rgba(23, 76, 69, 0.1);
+  transform: translateY(-10px) rotate(-1.2deg) scale(1.02);
+  border-color: #f2b56b;
+  box-shadow: 6px 6px 0 #f2b56b;
+
+  span {
+    animation: cartoonWiggle 0.55s ease;
+  }
 }
 
 .tm-card span {
+  display: inline-block;
   color: #f2b56b;
   font-size: 25px;
   font-weight: 800;
 }
 
 .tm-card h3 {
-  color: #174c45;
+  color: #e8f0ed;
   margin: 20px 0 10px;
 }
 
 .tm-card p {
-  color: #77817c;
+  color: #a4b8b0;
   font-size: 13px;
   line-height: 1.8;
 }
@@ -267,9 +300,10 @@
 
 .tm-solution-list div {
   padding: 18px;
-  background: #f6f8f5;
+  background: #162623;
+  border: 1px solid #243b36;
   border-radius: 10px;
-  color: #174c45;
+  color: #d8ece4;
   font-size: 14px;
   font-weight: 600;
 }
@@ -278,18 +312,19 @@
   display: flex;
   gap: 35px;
   align-items: flex-start;
-  background: white;
+  background: #162623;
+  border: 1px solid #243b36;
   padding: 40px;
   border-radius: 20px;
   margin-top: 35px;
-  box-shadow: 0 10px 35px rgba(23, 76, 69, 0.06);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
 }
 
 .tm-avatar {
   width: 100px;
   height: 100px;
   min-width: 100px;
-  background: #dcebe2;
+  background: #233c36;
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -297,18 +332,18 @@
 }
 
 .tm-persona h3 {
-  color: #174c45;
+  color: #e8f0ed;
   margin: 0 0 8px;
 }
 
 .tm-persona p {
-  color: #77817c;
+  color: #a4b8b0;
   font-size: 13px;
   line-height: 1.8;
 }
 
 .tm-persona strong {
-  color: #174c45;
+  color: #7cc3a8;
 }
 
 .tm-flow {
@@ -322,11 +357,18 @@
 
 .tm-flow div {
   background: #174c45;
-  color: white;
+  border: 1px solid #296b61;
+  color: #e8f0ed;
   padding: 17px 20px;
   border-radius: 10px;
   font-size: 12px;
   font-weight: 600;
+  transition: transform 0.35s var(--spring), border-color 0.25s ease;
+
+  &:hover {
+    transform: translateY(-5px) scale(1.06);
+    border-color: #f2b56b;
+  }
 }
 
 .tm-flow span {
@@ -342,8 +384,8 @@
 }
 
 .tm-wire {
-  background: white;
-  border: 1px solid #dce2dc;
+  background: #162623;
+  border: 1px solid #243b36;
   padding: 20px;
   border-radius: 15px;
   height: 320px;
@@ -351,14 +393,14 @@
 
 .tm-wire-header {
   height: 30px;
-  background: #dcebe2;
+  background: #28443d;
   border-radius: 5px;
   margin-bottom: 20px;
 }
 
 .tm-wire-box {
   height: 100px;
-  background: #e9eee9;
+  background: #1f342f;
   border-radius: 8px;
   margin-bottom: 15px;
 }
@@ -366,7 +408,7 @@
 .tm-wire-line {
   height: 10px;
   width: 90%;
-  background: #e9eee9;
+  background: #233a34;
   border-radius: 5px;
   margin-bottom: 12px;
 }
@@ -380,7 +422,7 @@
 }
 
 .tm-section h3 {
-  color: #174c45;
+  color: #e8f0ed;
   margin: 35px 0 20px;
 }
 
@@ -394,6 +436,7 @@
 .tm-colors div {
   min-height: 110px;
   border-radius: 12px;
+  border: 1px solid #243b36;
   display: flex;
   align-items: end;
   padding: 12px;
@@ -404,30 +447,32 @@
 
 .tm-type {
   padding: 30px;
-  background: #f6f8f5;
+  background: #162623;
+  border: 1px solid #243b36;
   border-radius: 15px;
 }
 
 .tm-type h1 {
   font-size: 42px;
-  color: #174c45;
+  color: #e8f0ed;
   margin: 0 0 10px;
 }
 
 .tm-type p {
-  color: #5c9b83;
+  color: #7cc3a8;
   font-size: 18px;
 }
 
 .tm-type small {
-  color: #77817c;
+  color: #a4b8b0;
 }
 
 .tm-conclusion {
-  background: #174c45;
+  background: #112925;
+  border-top: 1px solid #224740;
   padding: 90px 12%;
   text-align: center;
-  color: white;
+  color: #e8f0ed;
 }
 
 .tm-conclusion .tm-label {
@@ -441,7 +486,7 @@
 }
 
 .tm-conclusion p {
-  color: #d0ded8;
+  color: #c2d4cd;
   line-height: 1.8;
   max-width: 650px;
   margin: 0 auto 35px;
@@ -451,22 +496,28 @@
   display: inline-block;
   padding: 15px 28px;
   background: #f2b56b;
-  color: #174c45;
+  color: #0c1614;
   text-decoration: none;
   border-radius: 30px;
   font-weight: 700;
   font-size: 13px;
-  transition: 0.3s;
+  transition: transform 0.35s var(--spring), background 0.25s ease, box-shadow 0.35s var(--spring);
 }
 
 .tm-back-button:hover {
-  background: white;
-  transform: translateY(-3px);
+  background: #ffd094;
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 4px 5px 0 #7cc3a8;
+}
+
+.tm-back-button:active {
+  transform: translateY(1px) scale(0.95, 1.04);
 }
 
 .tm-footer {
-  background: #103a35;
-  color: #d0ded8;
+  background: #08100e;
+  border-top: 1px solid #1b2c29;
+  color: #a4b8b0;
   text-align: center;
   padding: 25px;
   font-size: 12px;

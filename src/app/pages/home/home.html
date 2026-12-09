@@ -1,0 +1,798 @@
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="#home" (click)="scrollToSection('home', $event)" class="logo">Mayuri<span>.</span></a>
+
+  <div class="nav-links">
+    <a href="#home" (click)="scrollToSection('home', $event)">Home</a>
+    <a href="#about" (click)="scrollToSection('about', $event)">About</a>
+    <a href="#work" (click)="scrollToSection('work', $event)">My Work</a>
+    <a href="#resume" (click)="scrollToSection('resume', $event)">Resume</a>
+    <a href="#blog" (click)="scrollToSection('blog', $event)">Blog</a>
+    <a href="#contact" (click)="scrollToSection('contact', $event)">Contact</a>
+  </div>
+
+  <a href="#contact" (click)="scrollToSection('contact', $event)" class="nav-button">Let's Talk ↗</a>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="availability">
+      <span class="dot"></span>
+      AVAILABLE FOR OPPORTUNITIES
+    </div>
+
+    <p class="intro">HELLO, I'M MAYURI —</p>
+
+    <h1>
+      Designing
+      <span>experiences</span>
+      that feel
+      <em>beautiful.</em>
+    </h1>
+
+    <p class="hero-description">
+      I'm a UI/UX Designer passionate about creating meaningful
+      digital experiences through thoughtful design,
+      creativity and simplicity.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#work" (click)="scrollToSection('work', $event)" class="primary-btn">Explore My Work ↗</a>
+      <a href="#about" (click)="scrollToSection('about', $event)" class="secondary-btn">More About Me</a>
+    </div>
+    <br>
+
+  </div>
+
+  <div class="hero-image">
+    <div class="hero-mascot-badge" title="Hi! I'm Mayuri">
+      <img
+        src="/images/cartoon-hero.jpg"
+        alt="Mayuri cartoon designer mascot waving"
+      />
+      <span>Hey! 👋</span>
+    </div>
+
+    <div class="image-frame">
+      <img
+        src="/images/pic.jpeg"
+        alt="Mayuri - UI/UX Designer"
+      />
+    </div>
+
+    <div class="image-caption">
+      <span>01 / 04</span>
+      <span>CREATIVE MINDSET ✳</span>
+    </div>
+
+    <div class="floating-card">
+      <span>✳</span>
+      Designing with purpose.
+    </div>
+  </div>
+
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div>
+    UI DESIGN ✳ UX RESEARCH ✳ FIGMA ✳
+    WIREFRAMING ✳ PROTOTYPING ✳
+    UI DESIGN ✳ UX RESEARCH ✳
+  </div>
+</div>
+
+<!-- ABOUT SECTION -->
+<section class="about section" id="about">
+
+  <div class="section-label">01 — A LITTLE ABOUT ME</div>
+
+  <div class="about-content">
+    <h2>
+      Good design is not just
+      about how things <em>look.</em>
+      It's about how they <em>feel.</em>
+    </h2>
+
+    <div class="about-text">
+      <p>
+        I'm Mayuri, an aspiring UI/UX Designer who loves
+        transforming ideas into intuitive and visually
+        engaging digital experiences.
+      </p>
+
+      <p>
+        I believe in clean interfaces, meaningful interactions
+        and designs that make people's lives easier.
+      </p>
+
+      <a href="#contact" (click)="scrollToSection('contact', $event)" class="text-link">
+        Let's create something together ↗
+      </a>
+    </div>
+  </div>
+
+</section>
+
+<!-- SKILLS -->
+<section class="skills section" id="skills">
+
+  <div class="section-label">02 — WHAT I DO</div>
+
+  <div class="skills-header">
+    <h2>My creative <em>expertise.</em></h2>
+
+    <div class="skills-mascot-card">
+      <img
+        src="/images/cartoon-creative.jpg"
+        alt="Cartoon designer sketching UI wireframes"
+      />
+      <div>
+        <span>DESIGN STUDIO</span>
+        <p>Sketching ideas into pixels ✦</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="skill-grid">
+
+    <div class="skill-card">
+      <span>01</span>
+      <h3>UI Design</h3>
+      <p>Creating beautiful, consistent and user-friendly interfaces.</p>
+    </div>
+
+    <div class="skill-card">
+      <span>02</span>
+      <h3>UX Research</h3>
+      <p>Understanding users, their needs and their experiences.</p>
+    </div>
+
+    <div class="skill-card">
+      <span>03</span>
+      <h3>Wireframing</h3>
+      <p>Building structured layouts and planning user journeys.</p>
+    </div>
+
+    <div class="skill-card">
+      <span>04</span>
+      <h3>Prototyping</h3>
+      <p>Turning design ideas into interactive experiences.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROJECTS -->
+<!-- SELECTED WORK SECTION -->
+
+<section class="projects section" id="work">
+
+  <div class="section-label">
+    03 — SELECTED WORK
+  </div>
+
+  <div class="work-header">
+    <div>
+      <p class="work-subtitle">A FEW THINGS I'VE DESIGNED</p>
+      <h2>
+        Turning ideas into
+        <em>experiences.</em>
+      </h2>
+    </div>
+
+    <p class="work-description">
+      A collection of creative projects where strategy,
+      creativity and thoughtful design come together.
+    </p>
+  </div>
+
+  <!-- PROJECT 1 -->
+
+  <div class="project-grid">
+
+    <article class="project-card">
+
+      <a routerLink="/project/shopease" class="project-visual shop-image" aria-label="View ShopEase Case Study">
+        <span class="project-number">01 / 04</span>
+
+        <div class="project-preview shop-preview">
+          <span>shop<span class="preview-accent">ease.</span></span>
+          <h3>Find your<br>everyday favourites.</h3>
+          <p>Discover. Shop. Enjoy.</p>
+          <div class="preview-button">EXPLORE COLLECTION</div>
+        </div>
+
+        <span class="view-project">↗</span>
+      </a>
+
+      <div class="project-info">
+
+        <div>
+          <span class="project-category">MOBILE APP · E-COMMERCE</span>
+          <h3>ShopEase</h3>
+          <p>A seamless shopping experience designed for modern shoppers.</p>
+        </div>
+
+        <div class="project-tags">
+          <span>UI Design</span>
+          <span>UX Research</span>
+          <span>Figma</span>
+        </div>
+
+      </div>
+
+    </article>
+
+
+    <!-- PROJECT 2 -->
+
+    <article class="project-card">
+
+      <a routerLink="/project/fintrack" class="project-visual finance-image" aria-label="View FinTrack Case Study">
+        <span class="project-number">02 / 04</span>
+
+        <div class="finance-preview">
+
+          <p>YOUR FINANCIAL OVERVIEW</p>
+
+          <h3>Good morning!</h3>
+
+          <div class="balance-box">
+            <span>Total Balance</span>
+            <strong>₹2,45,800</strong>
+            <small>↗ 12.8% this month</small>
+          </div>
+
+          <div class="finance-stats">
+            <div>Income<br><strong>₹45,000</strong></div>
+            <div>Expenses<br><strong>₹18,500</strong></div>
+          </div>
+
+        </div>
+
+        <span class="view-project">↗</span>
+      </a>
+
+      <div class="project-info">
+
+        <div>
+          <span class="project-category">WEB APP · FINTECH</span>
+          <h3>FinTrack</h3>
+          <p>A simple and intuitive dashboard for managing personal finances.</p>
+        </div>
+
+        <div class="project-tags">
+          <span>Dashboard</span>
+          <span>Data Visualization</span>
+          <span>UI Design</span>
+        </div>
+
+      </div>
+
+    </article>
+
+
+    <!-- PROJECT 3 -->
+
+    <article class="project-card">
+
+      <a routerLink="/project/travelmate" class="project-visual travel-image" aria-label="View TravelMate Case Study">
+        <span class="project-number">03 / 04</span>
+
+        <div class="travel-preview">
+          <span>YOUR NEXT ADVENTURE</span>
+          <h3>Explore<br>the world.</h3>
+          <p>Discover places worth remembering.</p>
+          <div class="travel-button">EXPLORE NOW ↗</div>
+        </div>
+
+        <span class="view-project">↗</span>
+      </a>
+
+      <div class="project-info">
+
+        <div>
+          <span class="project-category">MOBILE APP · TRAVEL</span>
+          <h3>TravelMate</h3>
+          <p>Making travel planning simple, inspiring and effortless.</p>
+        </div>
+
+        <div class="project-tags">
+          <span>Mobile UI</span>
+          <span>User Journey</span>
+          <span>Prototyping</span>
+        </div>
+
+      </div>
+
+    </article>
+
+
+    <!-- PROJECT 4 -->
+
+    <article class="project-card">
+
+      <a routerLink="/project/medicare" class="project-visual healthcare-image" aria-label="View MediCare Case Study">
+        <span class="project-number">04 / 04</span>
+
+        <div class="health-preview">
+          <span>MEDICARE</span>
+          <h3>Your health,<br>our priority.</h3>
+          <p>Healthcare made simpler.</p>
+          <div class="health-button">BOOK APPOINTMENT</div>
+        </div>
+
+        <span class="view-project">↗</span>
+      </a>
+
+      <div class="project-info">
+
+        <div>
+          <span class="project-category">MOBILE APP · HEALTHCARE</span>
+          <h3>MediCare</h3>
+          <p>A friendly healthcare experience for everyday wellness.</p>
+        </div>
+
+        <div class="project-tags">
+          <span>UX Design</span>
+          <span>Wireframing</span>
+          <span>Figma</span>
+        </div>
+
+      </div>
+
+    </article>
+
+  </div>
+
+  <div class="work-footer">
+    <p>MORE IDEAS. MORE STORIES. MORE DESIGN.</p>
+    <a href="#contact" (click)="scrollToSection('contact', $event)">HAVE A PROJECT IN MIND? ↗</a>
+  </div>
+
+</section>
+
+<!-- RESUME & EXPERIENCE SECTION -->
+<section class="resume section" id="resume">
+
+  <div class="section-label">04 — RESUME &amp; BACKGROUND</div>
+
+  <div class="resume-header">
+    <div>
+      <p class="resume-subtitle">GRAPHIC · PRODUCT · UI/UX DESIGNER</p>
+      <h2>
+        Experience, craft &amp;
+        <em>credentials.</em>
+      </h2>
+    </div>
+
+    <div class="resume-header-right">
+      <p class="resume-summary">
+        Multidisciplinary designer with hands-on experience across graphic,
+        product, packaging, and UI/UX design — creating packaging labels,
+        manuals, brochures, marketing assets, and intuitive digital interfaces.
+      </p>
+      <div class="resume-actions">
+        <button type="button" class="primary-btn resume-print-btn" (click)="printResume()">
+          Print / Save PDF ↗
+        </button>
+        <a
+          href="https://www.behance.net/mayurigarg14"
+          target="_blank"
+          rel="noopener"
+          class="secondary-btn"
+        >
+          Behance Portfolio
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="resume-grid">
+
+    <!-- LEFT COLUMN: EXPERIENCE & TECHNICAL PROJECT -->
+    <div class="resume-main">
+
+      <div class="resume-block-title">PROFESSIONAL EXPERIENCE</div>
+
+      <div class="timeline">
+
+        <article class="resume-card">
+          <div class="resume-card-top">
+            <div>
+              <h3>Graphic and Product Designer</h3>
+              <p class="resume-org">Medantrik Medtech</p>
+            </div>
+            <span class="resume-date">Oct 2026 – Present</span>
+          </div>
+          <ul>
+            <li>Create social media creatives, marketing campaign assets, and banners.</li>
+            <li>Design product packaging labels, brochures, and manuals.</li>
+            <li>Contribute to logo and branding work, as well as website design.</li>
+            <li>Work on design requirements for products including the NIVO Wearable Air Purifier and IronLung Respiratory Device.</li>
+          </ul>
+        </article>
+
+        <article class="resume-card">
+          <div class="resume-card-top">
+            <div>
+              <h3>Graphic Designer and E-commerce Executive</h3>
+              <p class="resume-org">Sahir Impex Pvt Ltd</p>
+            </div>
+            <span class="resume-date">June 2026 – Aug 2026</span>
+          </div>
+          <ul>
+            <li>Managed Myntra product listings, catalogue presentation, and visual merchandising.</li>
+            <li>Designed product banners, promotional creatives, and social media creatives.</li>
+            <li>Edited product images and worked on product photography.</li>
+            <li>Handled marketplace order and return management.</li>
+          </ul>
+        </article>
+
+        <article class="resume-card">
+          <div class="resume-card-top">
+            <div>
+              <h3>UI/UX &amp; Graphic Design Trainee</h3>
+              <p class="resume-org">DUCAT India</p>
+            </div>
+            <span class="resume-date">Jan 2026 – Nov 2026</span>
+          </div>
+          <ul>
+            <li>Practised website and mobile app interface design using Figma, including wireframing and prototyping.</li>
+            <li>Applied UX design principles, user research methods, and usability testing in design exercises and projects.</li>
+            <li>Created graphic assets using Photoshop, Illustrator, Canva, and InDesign.</li>
+            <li>Built foundational knowledge of HTML, CSS, and JS and applied design concepts in practical projects.</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <div class="resume-block-title resume-block-spaced">FEATURED TECHNICAL PROJECT</div>
+
+      <article class="resume-card">
+        <div class="resume-card-top">
+          <div>
+            <h3>NEXUS-UI</h3>
+            <p class="resume-org">React UI Component System</p>
+          </div>
+          <span class="resume-date">UI Engineering</span>
+        </div>
+        <ul>
+          <li>Built reusable UI components such as buttons, cards, forms, and inputs.</li>
+          <li>Designed clean and structured UI focusing on visual hierarchy, usability, and responsiveness.</li>
+          <li>Focused on improving UI/UX integration with development for real-world applications.</li>
+        </ul>
+      </article>
+
+    </div>
+
+    <!-- RIGHT COLUMN: EDUCATION, SKILLS, ACHIEVEMENTS & DETAILS -->
+    <aside class="resume-sidebar">
+
+      <div class="resume-panel">
+        <div class="resume-block-title">EDUCATION</div>
+
+        <div class="edu-item">
+          <span class="edu-year">2022 – 2026</span>
+          <h4>Bachelor of Tech in CS</h4>
+          <p>Shobhit University Gangoh</p>
+        </div>
+
+        <div class="edu-item">
+          <span class="edu-year">2021 – 2022</span>
+          <h4>Senior Secondary</h4>
+          <p>Geetagyan Sanskar Academy Gangoh</p>
+        </div>
+      </div>
+
+      <div class="resume-panel">
+        <div class="resume-block-title">SKILLS &amp; TOOLKIT</div>
+
+        <div class="skill-group">
+          <span class="skill-group-label">Design Software</span>
+          <div class="skill-pills">
+            <span>Canva · 3 yrs</span>
+            <span>Photoshop · ~2 yrs</span>
+            <span>Illustrator · ~2 yrs</span>
+            <span>Figma</span>
+            <span>InDesign</span>
+            <span>CorelDraw</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-group-label">Development &amp; Database</span>
+          <div class="skill-pills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>Python</span>
+            <span>MySQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="resume-panel">
+        <div class="resume-block-title">ACHIEVEMENTS</div>
+
+        <ul class="achievement-list">
+          <li>1st position in Ideathon for an innovative communication solution.</li>
+          <li>3rd rank in International and 1st rank in National Abacus championship.</li>
+          <li>Volunteer in College Tech Fest, supporting event coordination.</li>
+        </ul>
+      </div>
+
+      <div class="resume-panel resume-contact-strip">
+        <div class="resume-block-title">RESUME CONTACT</div>
+        <p>Gangoh, Saharanpur, Uttar Pradesh</p>
+        <p><a href="tel:+918865818739">+91 8865818739</a></p>
+        <p><a href="mailto:mayurigarg7781@gmail.com">mayurigarg7781@gmail.com</a></p>
+      </div>
+
+    </aside>
+
+  </div>
+
+</section>
+
+<!-- BLOG -->
+<!-- BLOG SECTION -->
+
+<section class="blog section" id="blog">
+
+  <div class="section-label">
+    05 — THE DESIGN JOURNAL
+  </div>
+
+  <div class="blog-header">
+
+    <div>
+      <p class="blog-subtitle">THOUGHTS, IDEAS & CREATIVITY</p>
+
+      <h2>
+        A space for
+        <em>curious minds.</em>
+      </h2>
+    </div>
+
+    <p class="blog-description">
+      Exploring the little details that make digital
+      experiences more meaningful, beautiful and human.
+    </p>
+
+  </div>
+
+  <div class="blog-grid">
+
+    <!-- BLOG 1 -->
+
+    <article class="blog-card">
+
+      <a routerLink="/journal/ui-vs-ux-design" class="blog-image blog-one" aria-label="Read UI vs UX Design article">
+        <span>UI / UX DESIGN</span>
+      </a>
+
+      <div class="blog-content">
+
+        <div class="blog-meta">
+          <span>DESIGN BASICS</span>
+          <span>5 MIN READ</span>
+        </div>
+
+        <h3>
+          UI vs UX Design: Understanding the difference.
+        </h3>
+
+        <p>
+          Understanding how visual design and user
+          experience work together to create better products.
+        </p>
+
+        <a routerLink="/journal/ui-vs-ux-design" class="blog-read-link">READ ARTICLE ↗</a>
+
+      </div>
+
+    </article>
+
+
+    <!-- BLOG 2 -->
+
+    <article class="blog-card">
+
+      <a routerLink="/journal/figma-workflow" class="blog-image blog-two" aria-label="Read Figma workflow article">
+        <span>FIGMA &amp; DESIGN</span>
+      </a>
+
+      <div class="blog-content">
+
+        <div class="blog-meta">
+          <span>DESIGN PROCESS</span>
+          <span>7 MIN READ</span>
+        </div>
+
+        <h3>
+          From ideas to interfaces: My Figma workflow.
+        </h3>
+
+        <p>
+          A look into wireframing, design systems and
+          turning creative ideas into digital interfaces.
+        </p>
+
+        <a routerLink="/journal/figma-workflow" class="blog-read-link">READ ARTICLE ↗</a>
+
+      </div>
+
+    </article>
+
+
+    <!-- BLOG 3 -->
+
+    <article class="blog-card">
+
+      <a routerLink="/journal/power-of-simplicity" class="blog-image blog-three" aria-label="Read simplicity in design article">
+        <span>CREATIVE THINKING</span>
+      </a>
+
+      <div class="blog-content">
+
+        <div class="blog-meta">
+          <span>DESIGN TIPS</span>
+          <span>4 MIN READ</span>
+        </div>
+
+        <h3>
+          Why simplicity is the secret behind great design.
+        </h3>
+
+        <p>
+          Discover why clean layouts, thoughtful spacing
+          and simple interactions matter.
+        </p>
+
+        <a routerLink="/journal/power-of-simplicity" class="blog-read-link">READ ARTICLE ↗</a>
+
+      </div>
+
+    </article>
+
+  </div>
+
+  <div class="blog-footer">
+    <p>ALWAYS LEARNING. ALWAYS CREATING.</p>
+    <span>MADE WITH CURIOSITY ♡</span>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+
+  <div class="section-heading">
+    <span class="section-label">GET IN TOUCH</span>
+    <h2>Let's create something <span>beautiful.</span></h2>
+    <p>
+      Have a project in mind or just want to say hello?
+      I'd love to hear from you.
+    </p>
+  </div>
+
+  <div class="contact-wrapper">
+
+    <!-- CONTACT FORM -->
+    <div class="contact-form-wrapper">
+      <h3>Send me a message</h3>
+
+      <form (submit)="sendMessage($event)">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input
+            type="text"
+            id="subject"
+            name="subject"
+            placeholder="What is this about?"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Your Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="Write your message here..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="contact-btn" [disabled]="isSending">
+          {{ isSending ? 'Sending...' : 'Send Message →' }}
+        </button>
+
+      </form>
+    </div>
+
+    <!-- CONTACT INFORMATION -->
+    <div class="contact-info">
+      <h3>Let's connect</h3>
+
+      <p>
+        I'm always open to discussing new projects,
+        creative ideas and opportunities.
+      </p>
+
+      <div class="contact-detail">
+        <span>Email</span>
+        <a href="mailto:mayurigarg7781@gmail.com">
+          mayurigarg7781@gmail.com
+        </a>
+      </div>
+
+      <div class="contact-detail">
+        <span>Location</span>
+        <p>Noida, India</p>
+      </div>
+
+      <div class="contact-detail">
+        <span>Social Media</span>
+        <div class="contact-socials">
+          <a href="https://www.linkedin.com/in/mayurigarg14/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="contact-mascot">
+        <img
+          src="/images/cartoon-contact.jpg"
+          alt="Cartoon designer sending a message paper plane"
+        />
+        <div>
+          <span>ALWAYS IN TOUCH</span>
+          <p>Drop a message — let's build something memorable!</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#home" (click)="scrollToSection('home', $event)" class="logo">Mayuri<span>.</span></a>
+  <p>Designed with creativity & ♡ by Mayuri</p>
+  <a href="#home" (click)="scrollToSection('home', $event)">BACK TO TOP ↑</a>
+</footer>

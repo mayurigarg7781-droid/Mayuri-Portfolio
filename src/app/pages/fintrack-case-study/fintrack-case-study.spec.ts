@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 
 import { FintrackCaseStudy } from './fintrack-case-study';
 
@@ -9,6 +10,7 @@ describe('FintrackCaseStudy', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [FintrackCaseStudy],
+      providers: [provideRouter([])],
     }).compileComponents();
 
     fixture = TestBed.createComponent(FintrackCaseStudy);

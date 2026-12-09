@@ -1,0 +1,133 @@
+<nav class="journal-navbar">
+  <a [routerLink]="['/']" fragment="blog" class="back-link">← Back to Journal</a>
+  <a routerLink="/" class="journal-logo">Mayuri<span>.</span></a>
+  <span class="journal-label">THE DESIGN JOURNAL</span>
+</nav>
+
+<article class="journal-article">
+  <!-- HERO -->
+  <header class="article-hero">
+    <div class="article-meta">
+      <span class="article-badge">{{ article().badge }}</span>
+      <span>{{ article().category }}</span>
+      <span>{{ article().readTime }}</span>
+    </div>
+
+    <h1>{{ article().title }}</h1>
+    <p class="article-subtitle">{{ article().subtitle }}</p>
+
+    <div class="author-strip">
+      <img src="/images/cartoon-hero.jpg" alt="Mayuri Garg" />
+      <div>
+        <strong>Mayuri Garg</strong>
+        <span>Graphic · Product · UI/UX Designer</span>
+      </div>
+    </div>
+
+    <div class="article-cover">
+      <img [src]="article().coverImage" [alt]="article().title" />
+    </div>
+  </header>
+
+  <!-- BODY -->
+  <div class="article-body">
+    <blockquote class="article-quote">
+      “{{ article().quote }}”
+    </blockquote>
+
+    @for (section of article().sections; track section.heading; let idx = $index) {
+      <section class="article-section">
+        <span class="section-index">0{{ idx + 1 }}</span>
+        <h2>{{ section.heading }}</h2>
+
+        @for (paragraph of section.paragraphs; track paragraph) {
+          <p>{{ paragraph }}</p>
+        }
+
+        @if (section.points?.length) {
+          <ul class="article-points">
+            @for (point of section.points; track point) {
+              <li>{{ point }}</li>
+            }
+          </ul>
+        }
+      </section>
+    }
+
+    @if (article().comparison; as comp) {
+      <section class="comparison-grid">
+        <div class="comparison-card">
+          <span class="comparison-tag">PERSPECTIVE A</span>
+          <h3>{{ comp.leftTitle }}</h3>
+          <ul>
+            @for (item of comp.leftItems; track item) {
+              <li>{{ item }}</li>
+            }
+          </ul>
+        </div>
+
+        <div class="comparison-card comparison-accent">
+          <span class="comparison-tag">PERSPECTIVE B</span>
+          <h3>{{ comp.rightTitle }}</h3>
+          <ul>
+            @for (item of comp.rightItems; track item) {
+              <li>{{ item }}</li>
+            }
+          </ul>
+        </div>
+      </section>
+    }
+
+    <section class="takeaways-box">
+      <span class="takeaways-label">KEY TAKEAWAYS</span>
+      <h3>What to remember</h3>
+      <ul>
+        @for (tip of article().takeaways; track tip) {
+          <li>{{ tip }}</li>
+        }
+      </ul>
+    </section>
+
+    <!-- AUTHOR CTA -->
+    <section class="author-cta">
+      <img src="/images/cartoon-contact.jpg" alt="Connect with Mayuri" />
+      <div>
+        <span class="takeaways-label">WRITTEN BY MAYURI</span>
+        <h3>Have thoughts or a project in mind?</h3>
+        <p>I love discussing UI/UX systems, product craft, and new creative collaborations.</p>
+        <div class="cta-buttons">
+          <a [routerLink]="['/']" fragment="contact" class="primary-btn">Let's Talk ↗</a>
+          <a [routerLink]="['/']" fragment="work" class="secondary-btn">View Selected Work</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- READ NEXT -->
+  <section class="related-section">
+    <div class="related-header">
+      <span>CONTINUE READING</span>
+      <h2>More from <em>The Design Journal.</em></h2>
+    </div>
+
+    <div class="related-grid">
+      @for (post of relatedArticles(); track post.slug) {
+        <a [routerLink]="['/journal', post.slug]" class="related-card">
+          <div class="related-meta">
+            <span>{{ post.category }}</span>
+            <span>{{ post.readTime }}</span>
+          </div>
+          <h3>{{ post.title }}</h3>
+          <p>{{ post.subtitle }}</p>
+          <span class="related-link">READ ARTICLE ↗</span>
+        </a>
+      }
+    </div>
+  </section>
+</article>
+
+<footer class="journal-footer">
+  <a routerLink="/" class="journal-logo">Mayuri<span>.</span></a>
+  <p>Designed with creativity &amp; ♡ by Mayuri</p>
+  <a [routerLink]="['/']" fragment="blog">BACK TO JOURNAL ↑</a>
+</footer>
